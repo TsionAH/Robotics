@@ -53,3 +53,30 @@ Observation: The 0.8 voxel configuration had the highest measured
 processing frequency in these experiments.
 Note: Path length is not an accuracy metric. Ground-truth comparison
 is required to assess trajectory accuracy.
+## Full Sequence Evaluation — KITTI Sequence 00
+
+Ground-truth poses were obtained from the KITTI Odometry ground-truth archive. Both the estimated and reference trajectories contained 4,541 poses.
+
+### Absolute Pose Error (ATE)
+
+- Pose relation: Translation
+- Alignment: SE(3) Umeyama alignment
+- Scale correction: Disabled
+- Mean ATE: 3.2130 m
+- Median ATE: 2.7741 m
+- RMSE ATE: 3.6199 m
+- Maximum ATE: 7.7031 m
+
+### Relative Pose Error (RPE)
+
+- Pose relation: Translation
+- Relative interval: 1 frame
+- Pair selection: Consecutive pairs
+- Alignment: SE(3) Umeyama alignment
+- Scale correction: Disabled
+- Mean RPE: 1.1555 m
+- Median RPE: 1.1980 m
+- RMSE RPE: 1.2165 m
+- Maximum RPE: 1.8974 m
+
+ATE and RPE plots and numerical result archives are stored in `results/graphs/` and `results/evaluation/`, respectively.
