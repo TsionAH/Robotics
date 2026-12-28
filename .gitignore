@@ -1,0 +1,36 @@
+# Python virtual environments
+venv/
+rosbags_env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Build and installation files
+build/
+install/
+log/
+.pybuild/
+
+# Large datasets and ROS bags
+datasets/
+*.bag
+*.db3
+*.mcap
+
+# Temporary files
+*.tmp
+*.swp
+.DS_Store
+
+# IDE settings
+.vscode/
+.idea/
+
+# External GenZ-ICP source repository
+/src/genz-icp/
+
+# Screen recordings are stored separately
+/results/videos/
